@@ -1,0 +1,13 @@
+{
+    "name": "enterprise-portal-root",
+    "version": "1.0.0",
+    "description": "Root package.json to manage frontend and backend scripts",
+    "private": true,
+    "scripts": {
+        "dev": "npm run dev --prefix frontend",
+        "build": "npm run build --prefix frontend",
+        "preview": "npm run preview --prefix frontend",
+        "lint": "npm run lint --prefix frontend",
+        "backend:start": "cd backend && uvicorn app.main:app --reload --host 0.0.0.0"
+    }
+}
